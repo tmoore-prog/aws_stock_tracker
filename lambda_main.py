@@ -1,4 +1,4 @@
-from database import check_db_status, drop_db_table, create_table
+from database import drop_db_table, create_table
 from database import load_prelim_data, load_daily_data
 from reporting import send_report_email
 from datetime import datetime, timedelta
